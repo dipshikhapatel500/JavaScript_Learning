@@ -1,0 +1,1 @@
+const deep =['cat','dog','ox','bull']
