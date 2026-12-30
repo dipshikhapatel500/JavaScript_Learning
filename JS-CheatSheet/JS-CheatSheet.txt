@@ -1,0 +1,38 @@
+JavaScript Cheatsheet
+https://github.com/msrajawat298/learning-stuffs/blob/main/Interview_prepration/JS/JS-Learning.md#variables
+Table of Contents
+Variables
+Data Types
+Operators
+Functions
+Control Flow
+Loops
+Arrays
+Objects
+ES6 Features
+Error Handling
+DOM Manipulation
+1. Variables
+Declaration:
+let – block-scoped, re-assignable.
+const – block-scoped, read-only.
+var – function-scoped, can be re-assigned.
+let age = 25;
+const name = "John";
+var city = "New York";
+2. Data Types
+    1. Primitive Data Types (7)
+        Data Type	Example	Meaning
+        String	"""Hello"""	Text
+        Number	123	Numbers (integer/decimal)
+        Boolean	true	True or False
+        Undefined	let x;	Value assign nahi hui
+        Null	let y = null;	Intentionally empty value
+        Symbol	Symbol('id')	Unique identifier
+        BigInt	123n	Very large integer
+
+
+Type Checking:
+typeof "Hello"; // "string"
+typeof 123;     // "number"
+typeof true;    // "boolean"
