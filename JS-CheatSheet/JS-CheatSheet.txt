@@ -36,3 +36,12 @@ Type Checking:
 typeof "Hello"; // "string"
 typeof 123;     // "number"
 typeof true;    // "boolean"
+
+Scope in JavaScript defines the accessibility or visibility of variables in our code.
+
+We use scope to control where variables can be accessed and to avoid unwanted access or conflicts between variables.
+
+There are mainly three types of scope:
+1. Global scope: Variables declared outside functions and blocks can generally be accessed throughout the script.
+2. Function scope: Variables declared inside a function are accessible only within that function.
+3. Block scope: Variables declared using let and const inside a block are accessible only within that block.
